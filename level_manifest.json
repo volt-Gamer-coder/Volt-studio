@@ -1,0 +1,19 @@
+{
+  "schema": "voltdash-apk-asset-v1",
+  "levelId": "starter-volt-circuit",
+  "levelName": "Volt Circuit",
+  "slug": "volt_circuit",
+  "author": "VoltAI",
+  "difficulty": "Normal",
+  "startingMode": "cube",
+  "startingSpeed": "1x",
+  "objectCount": 26,
+  "apkTargetPaths": {
+    "gmdAssetPath": "assets/levels/volt_circuit.gmd",
+    "manifestPath": "assets/volt_ai/level_manifest.json",
+    "rawLevelDataPath": "assets/volt_ai/volt_circuit_level_string.txt",
+    "androidSaveDataPath": "/data/data/com.robtopx.geometryjump/files/CCLocalLevels.dat",
+    "geodeSavesPath": "/Android/media/com.geode.launcher/game/save/CCLocalLevels.dat"
+  },
+  "generatedAt": "2026-12-12T11:03:11.345Z"
+}

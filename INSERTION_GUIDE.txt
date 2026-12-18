@@ -1,0 +1,25 @@
+VoltDash Studio - Geometry Dash APK Insertion Guide
+====================================================
+Level Name: Volt Circuit
+Objects: 26
+Mode: CUBE | Speed: 1x
+
+WHERE TO PUT EACH FILE
+----------------------
+1. Inside Geometry Dash APK (for APK Patching via MT Manager or APK Editor Studio):
+   - Copy: assets/levels/volt_circuit.gmd
+     -> Put inside APK at: /assets/levels/volt_circuit.gmd
+   - Copy: assets/volt_ai/level_manifest.json
+     -> Put inside APK at: /assets/volt_ai/level_manifest.json
+   - Copy: assets/volt_ai/volt_circuit_level_string.txt
+     -> Put inside APK at: /assets/volt_ai/volt_circuit_level_string.txt
+   * Important: After adding files into GeometryDash.apk, re-sign the APK using MT Manager or apksigner before installing on Android.
+
+2. Android Save Data (Direct Create-Tab Injection - Appears in "Create" > "My Levels"):
+   - Copy: CCLocalLevels.dat
+     -> Stock GD (Root / Shizuku / ADB): /data/data/com.robtopx.geometryjump/files/CCLocalLevels.dat
+     -> Geode Launcher (No Root Needed): /Android/media/com.geode.launcher/game/save/CCLocalLevels.dat
+
+3. GDShare / Geode One-Tap Import (No APK Editing Needed):
+   - Copy volt_circuit.gmd anywhere in your phone's /Downloads/ folder.
+   - Open Geometry Dash with Geode + GDShare installed -> Create -> Import -> Select volt_circuit.gmd.
